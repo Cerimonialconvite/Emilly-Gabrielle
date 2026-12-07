@@ -219,7 +219,7 @@ document.addEventListener('visibilitychange',function(){if(document.hidden&&!mus
 /* abertura */
 var tm,foi=false;
 function abre(){if(foi)return;foi=true;quer=true;toca();lac.classList.remove('seg');carta.classList.add('abre');
- setTimeout(function(){carta.classList.add('fim');aberta=true},2300);var M=$('#msg');setTimeout(function(){M.classList.add('v')},2600);setTimeout(function(){M.classList.add('sai')},6300);setTimeout(function(){$('#tmsg').classList.add('fim')},6700);setTimeout(function(){porta.classList.add('entra')},8000);setTimeout(entraConvite,9000);setTimeout(function(){porta.classList.add('fim')},9900)}
+ setTimeout(function(){carta.classList.add('fim');aberta=true},2300);var M=$('#msg');setTimeout(function(){M.classList.add('v')},2600);setTimeout(function(){M.classList.add('sai')},7300);setTimeout(function(){$('#tmsg').classList.add('fim')},7700);setTimeout(function(){porta.classList.add('entra')},9000);setTimeout(entraConvite,10000);setTimeout(function(){porta.classList.add('fim')},10900)}
 var ja=false;function entraConvite(){if(ja)return;ja=true;comeca()}
 function seg(){if(foi)return;clearTimeout(tm);lac.classList.add('seg');tm=setTimeout(abre,1100)}function solta(){clearTimeout(tm);if(!foi)lac.classList.remove('seg')}
 lac.addEventListener('pointerdown',function(e){e.preventDefault();try{lac.setPointerCapture(e.pointerId)}catch(x){}seg()});lac.addEventListener('pointerup',solta);lac.addEventListener('pointercancel',solta);lac.addEventListener('contextmenu',function(e){e.preventDefault()});
