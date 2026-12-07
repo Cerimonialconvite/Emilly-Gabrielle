@@ -53,7 +53,7 @@ button:focus-visible,.bt:focus-visible{outline:2px solid var(--ouro);outline-off
 @font-face{font-family:Corm;src:url(fontes/cormorant-latin-500-normal.woff2) format("woff2");font-display:swap}
 .foil{background:url(img/foil.jpg) 0 40%/260% auto;animation:fo 6s ease-in-out infinite alternate}@keyframes fo{to{background-position:100% 60%}}
 .tx{background-image:linear-gradient(rgba(138,90,20,.34),rgba(138,90,20,.34)),url(img/foil.jpg);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 .5px 0 rgba(255,255,255,.8)) drop-shadow(0 -.4px 0 rgba(90,58,10,.35))}
-#msg{position:absolute;left:8%;right:8%;top:calc(720/8166*100%);text-align:center;opacity:0;visibility:hidden;pointer-events:none;transition:opacity 1s,filter 1s,scale 1s,visibility 1s}
+#tmsg{z-index:8;background:#F3ECDD url(img/mensagem.jpg) center/cover;container-type:inline-size;display:grid;place-items:center}#msg{width:84%;text-align:center;opacity:0;visibility:hidden;pointer-events:none;transition:opacity 1s,filter 1s,scale 1s,visibility 1s}
 #msg.v{opacity:1;visibility:visible}#msg.sai{opacity:0;filter:blur(7px);scale:1.05}
 #msg h2{font:400 17.5cqw/.95 Pinyon,cursive;padding:3cqw 4cqw 4cqw;-webkit-mask:linear-gradient(105deg,#000 45%,#0000 55%) 100% 0/230% 100% no-repeat;mask:linear-gradient(105deg,#000 45%,#0000 55%) 100% 0/230% 100% no-repeat}
 #msg.v h2{-webkit-mask-position:0 0;mask-position:0 0;transition:mask-position 1.9s ease-in-out .2s,-webkit-mask-position 1.9s ease-in-out .2s}
@@ -96,6 +96,7 @@ button:focus-visible,.bt:focus-visible{outline:2px solid var(--ouro);outline-off
  <button id="lacre" class="pos" aria-label="Segure o lacre para abrir"><svg id="anel" viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" pathLength="1" fill="none" stroke="#A67C2E" stroke-width="2"/></svg><img class="m1" src="img/lacre.webp" alt=""><img class="m2" src="img/lacre.webp" alt=""></button>
  <img id="c2" class="pos sai" style="left:24.91%;top:75.94%;width:50.19%" src="img/c2.webp?2" alt="Segure o lacre para abrir">
 </div></div>
+<div id="tmsg" class="tela"><div id="msg" aria-live="polite"><i class="orn foil"></i><h2 class="foil tx">Silêncio<br>no salão!</h2><p><b>A</b>caba de chegar<br>a mais ilustre presença<br>da temporada.</p><i class="orn inv foil"></i></div></div>
 <div id="porta" class="tela"><img class="folha e" src="img/porta-e.jpg?2" alt=""><img class="folha d" src="img/porta-d.jpg?2" alt="">
 </div>
 <main id="conv"><div id="arte"><img class="fundo" src="img/fundo2.jpg" alt=""><div id="pen"></div>
@@ -115,8 +116,7 @@ button:focus-visible,.bt:focus-visible{outline:2px solid var(--ouro);outline-off
   <div class="dias"><em>Faltam</em><b id="qd" class="foil tx">0</b><span>dias</span></div>
   <div class="lado e"><b id="qh" class="foil tx">0</b><span>horas</span></div><div class="lado"><b id="qm" class="foil tx">0</b><span>minutos</span></div>
   <div class="seg2">e <b id="qs">0</b> segundos para o baile</div></div></div>
- <div class="b" style="--x:259;--y:7480;--w:561"><button id="conf" aria-label="Confirme sua presença"><img src="img/confirme.webp" alt=""></button></div>
- <div id="msg" aria-live="polite"><i class="orn foil"></i><h2 class="foil tx">Silêncio<br>no salão!</h2><p><b>A</b>caba de chegar<br>a mais ilustre presença<br>da temporada.</p><i class="orn inv foil"></i></div>
+ <div class="b" style="--x:259;--y:7600;--w:561"><button id="conf" aria-label="Confirme sua presença"><img src="img/confirme.webp" alt=""></button></div>
 </div></main>
 <canvas id="fag"></canvas>
 <button id="som" aria-label="Pausar ou tocar a música"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="x" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/><path class="y" d="M17 10l4 4M21 10l-4 4"/></svg></button>
@@ -219,8 +219,8 @@ document.addEventListener('visibilitychange',function(){if(document.hidden&&!mus
 /* abertura */
 var tm,foi=false;
 function abre(){if(foi)return;foi=true;quer=true;toca();lac.classList.remove('seg');carta.classList.add('abre');
- setTimeout(function(){carta.classList.add('fim');aberta=true},2300);setTimeout(function(){porta.classList.add('entra')},3300);setTimeout(function(){if(!ja)$('#msg').classList.add('v')},4300);setTimeout(function(){porta.classList.add('fim')},5200);setTimeout(entraConvite,8600)}
-var ja=false;function entraConvite(){if(ja)return;ja=true;$('#msg').classList.add('sai');setTimeout(comeca,$('#msg').classList.contains('v')?800:0)}
+ setTimeout(function(){carta.classList.add('fim');aberta=true},2300);var M=$('#msg');setTimeout(function(){M.classList.add('v')},2600);setTimeout(function(){M.classList.add('sai')},6300);setTimeout(function(){$('#tmsg').classList.add('fim')},6700);setTimeout(function(){porta.classList.add('entra')},8000);setTimeout(entraConvite,9000);setTimeout(function(){porta.classList.add('fim')},9900)}
+var ja=false;function entraConvite(){if(ja)return;ja=true;comeca()}
 function seg(){if(foi)return;clearTimeout(tm);lac.classList.add('seg');tm=setTimeout(abre,1100)}function solta(){clearTimeout(tm);if(!foi)lac.classList.remove('seg')}
 lac.addEventListener('pointerdown',function(e){e.preventDefault();try{lac.setPointerCapture(e.pointerId)}catch(x){}seg()});lac.addEventListener('pointerup',solta);lac.addEventListener('pointercancel',solta);lac.addEventListener('contextmenu',function(e){e.preventDefault()});
 lac.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&!e.repeat){e.preventDefault();seg()}});lac.addEventListener('keyup',solta);
