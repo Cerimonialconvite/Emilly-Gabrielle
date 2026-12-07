@@ -61,11 +61,11 @@ button:focus-visible,.bt:focus-visible{outline:2px solid var(--ouro);outline-off
 .orn{display:block;width:57cqw;height:8.8cqw;margin:0 auto;-webkit-mask:url(img/ornato.svg) center/contain no-repeat;mask:url(img/ornato.svg) center/contain no-repeat}.inv{rotate:180deg}
 /* convite 1080x7531 */
 #conv{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain}
-#arte{position:relative;width:100%;aspect-ratio:1080/8166;container-type:inline-size;overflow:hidden}
+#arte{position:relative;width:100%;aspect-ratio:1080/8856;container-type:inline-size;overflow:hidden}
 #arte>.fundo{position:absolute;inset:0;width:100%;height:100%}
-.b{position:absolute;left:calc(var(--x)/1080*100%);top:calc(var(--y)/8166*100%);width:calc(var(--w)/1080*100%);opacity:0;translate:0 22px;transition:opacity 1.1s,translate 1.1s}.b.v{opacity:1;translate:0 0}.b>img{width:100%}
+.b{position:absolute;left:calc(var(--x)/1080*100%);top:calc(var(--y)/8856*100%);width:calc(var(--w)/1080*100%);opacity:0;translate:0 22px;transition:opacity 1.1s,translate 1.1s}.b.v{opacity:1;translate:0 0}.b>img{width:100%}
 @property --g{syntax:"<angle>";inherits:false;initial-value:0deg}
-#pen{position:absolute;left:50%;top:14.5%;width:260%;aspect-ratio:1;border-radius:50%;margin-left:-130%;translate:0 -50%;background:radial-gradient(closest-side,rgba(255,246,214,.95),rgba(255,222,140,.5) 35%,rgba(255,214,120,0));opacity:0;scale:.1;pointer-events:none}.arde #pen{animation:luz 1.8s ease-out}@keyframes luz{0%{opacity:0;scale:.1}25%{opacity:.8}100%{opacity:0;scale:1}}
+#pen{position:absolute;left:50%;top:13.36%;width:260%;aspect-ratio:1;border-radius:50%;margin-left:-130%;translate:0 -50%;background:radial-gradient(closest-side,rgba(255,246,214,.95),rgba(255,222,140,.5) 35%,rgba(255,214,120,0));opacity:0;scale:.1;pointer-events:none}.arde #pen{animation:luz 1.8s ease-out}@keyframes luz{0%{opacity:0;scale:.1}25%{opacity:.8}100%{opacity:0;scale:1}}
 #bra{border:0;background:none;opacity:1;translate:0 0}#bra canvas,#nom canvas{position:static;display:block;width:100%}
 #bra{position:absolute}#bra #cb{opacity:0}#bra.pronto #cb{opacity:1}#bra #cd{position:absolute;inset:0;height:100%}#bra.pronto #cd{opacity:0}
 #bra.chama{animation:ch 2.2s ease-in-out infinite}@keyframes ch{50%{scale:1.03}}
@@ -83,6 +83,7 @@ button:focus-visible,.bt:focus-visible{outline:2px solid var(--ouro);outline-off
 .tic{animation:tic .6s}@keyframes tic{from{opacity:.2}}
 #rel .foil.tic{animation:tic .6s,fo 6s ease-in-out infinite alternate}
 #conf{width:100%;aspect-ratio:561/190;border:.5cqw solid transparent;border-radius:99px;background:linear-gradient(#fffefb,#fffefb) padding-box,url(img/foil.jpg) center/200% border-box;display:grid;place-items:center;box-shadow:0 1cqw 3cqw rgba(120,85,30,.18)}#conf img{width:62%}
+#cores{text-align:center;color:#A8782B}#cores h3{font:400 9cqw/1.1 Pinyon,cursive;color:#B8892F}#cores ul{list-style:none;display:flex;justify-content:space-between;margin:2.6cqw 3cqw 2.2cqw}#cores li{position:relative;width:14.2cqw;font-size:4cqw;line-height:1.2;white-space:nowrap}#cores li span{display:block;padding-top:1cqw;margin:0 -2cqw}#cores .sw,#cores .sm{display:block}#cores .sm{aspect-ratio:198.6/287.7;-webkit-mask:url(img/moldura.svg) center/contain no-repeat;mask:url(img/moldura.svg) center/contain no-repeat;position:relative}#cores .sw{position:absolute;left:17%;right:17%;top:2.5cqw;height:15.4cqw;border-radius:50%;box-shadow:inset 0 0 1.6cqw rgba(60,30,10,.28)}#cores .ro{background:linear-gradient(125deg,#E39AAB,#F6CFD6 45%,#DE8FA1)}#cores .ve{background:linear-gradient(125deg,#8E1522,#C23A43 45%,#7E101C)}#cores .do{background:linear-gradient(125deg,#A87A2C,#F3DC9A 48%,#B4872F)}#cores .pr{background:linear-gradient(125deg,#8F949B,#F1F3F5 48%,#9A9FA6)}#cores p{font-size:4.5cqw;line-height:1.3}
 #som{position:absolute;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:6;width:44px;height:44px;border-radius:50%;display:none;place-items:center}#som.on{display:grid}#som svg{width:21px;fill:none;stroke:var(--ca);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}#som.mudo .x,#som:not(.mudo) .y{display:none}
 #forms{z-index:20;background:rgba(90,60,20,.45);padding:16px}#forms>div{position:relative;height:100%;background:#FDF9F1;border:1px solid #BB9C55;display:flex;flex-direction:column;overflow:hidden}
 #forms iframe{flex:1;border:0;width:100%}#forms p{margin:auto;padding:24px;font-size:24px;text-align:center}#fx{border-width:1px 0 0;font-size:19px;min-height:50px}
@@ -99,7 +100,7 @@ button:focus-visible,.bt:focus-visible{outline:2px solid var(--ouro);outline-off
 <div id="tmsg" class="tela"><div id="msg" aria-live="polite"><i class="orn foil"></i><h2 class="foil tx">Silêncio<br>no salão!</h2><p><b>A</b>caba de chegar<br>a mais ilustre presença<br>da temporada.</p><i class="orn inv foil"></i></div></div>
 <div id="porta" class="tela"><img class="folha e" src="img/porta-e.jpg?2" alt=""><img class="folha d" src="img/porta-d.jpg?2" alt="">
 </div>
-<main id="conv"><div id="arte"><img class="fundo" src="img/fundo2.jpg" alt=""><div id="pen"></div>
+<main id="conv"><div id="arte"><img class="fundo" src="img/fundo3.jpg" alt=""><div id="pen"></div>
  <div class="b" style="--x:288;--y:667;--w:505"><img src="img/t0.webp?2" alt="Eis o diamante da temporada"></div>
  <div class="b" id="bra" role="img" aria-label="Brasão EG" style="--x:259.4;--y:776;--w:561.2"><canvas id="cb"></canvas><canvas id="cd"></canvas></div>
  <div class="b" id="nom" style="--x:91.7;--y:1656.7;--w:896.6"><canvas id="cn" role="img" aria-label="Emilly Gabrielle"></canvas></div>
@@ -108,15 +109,16 @@ button:focus-visible,.bt:focus-visible{outline:2px solid var(--ouro);outline-off
  <div class="b" style="--x:259;--y:3206;--w:559"><img src="img/t3.webp?2" alt="Que a música nos conduza, que a noite nos encante e que a vossa companhia torne este momento eterno."></div>
  <div class="b" style="--x:136;--y:3930;--w:806"><img src="img/data.webp?2" alt="Sexta, 08 de janeiro de 2027, 21:00"></div>
  <div class="b" style="--x:214;--y:4492;--w:653"><img src="img/traje.webp?2" alt="Dress code: esporte fino. Vesti-vos com primor, pois todos os olhares estarão no salão."></div>
- <div class="b" style="--x:201;--y:5617;--w:683"><img src="img/local.webp?2" alt="Localização: Alameda das Framboesas, 151, Caminho das Árvores, Salvador, BA, 41820-450"></div>
- <div class="b" style="--x:290;--y:5985;--w:500"><a class="bt" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Alameda%20das%20Framboesas%2C%20151%2C%20Caminho%20das%20%C3%81rvores%2C%20Salvador%20-%20BA%2C%2041820-450"><svg viewBox="0 0 24 30" aria-hidden="true"><path d="M12 1C6 1 1.8 5.4 1.8 11c0 7.2 10.2 18 10.2 18s10.2-10.8 10.2-18C22.2 5.4 18 1 12 1Z"/><circle cx="12" cy="11" r="3.6"/></svg>Como chegar</a></div>
- <div class="b" style="--x:267;--y:6554;--w:543"><img src="img/aguardo.webp?2" alt="Aguardo vossa presença"></div>
- <div class="b" id="cont" style="--x:136;--y:6800;--w:806"><div id="rel" aria-label="Contagem regressiva">
+ <div class="b" id="cores" style="--x:140;--y:5610;--w:800"><h3>Cores bloqueadas</h3><ul><li><i class="sw ro"></i><i class="sm foil"></i><span>Rosa</span></li><li><i class="sw ve"></i><i class="sm foil"></i><span>Vermelho</span></li><li><i class="sw do"></i><i class="sm foil"></i><span>Dourado</span></li><li><i class="sw pr"></i><i class="sm foil"></i><span>Prata</span></li></ul><p>Por decreto real, pedimos que estas cores<br>não sejam usadas nesta noite.</p></div>
+ <div class="b" style="--x:201;--y:6307;--w:683"><img src="img/local.webp?2" alt="Localização: Alameda das Framboesas, 151, Caminho das Árvores, Salvador, BA, 41820-450"></div>
+ <div class="b" style="--x:290;--y:6675;--w:500"><a class="bt" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Alameda%20das%20Framboesas%2C%20151%2C%20Caminho%20das%20%C3%81rvores%2C%20Salvador%20-%20BA%2C%2041820-450"><svg viewBox="0 0 24 30" aria-hidden="true"><path d="M12 1C6 1 1.8 5.4 1.8 11c0 7.2 10.2 18 10.2 18s10.2-10.8 10.2-18C22.2 5.4 18 1 12 1Z"/><circle cx="12" cy="11" r="3.6"/></svg>Como chegar</a></div>
+ <div class="b" style="--x:267;--y:7244;--w:543"><img src="img/aguardo.webp?2" alt="Aguardo vossa presença"></div>
+ <div class="b" id="cont" style="--x:136;--y:7490;--w:806"><div id="rel" aria-label="Contagem regressiva">
   <img class="ram e" src="img/ramo.webp" alt=""><img class="ram" src="img/ramo.webp" alt=""><i class="pan"></i><i class="fr foil"></i>
   <div class="dias"><em>Faltam</em><b id="qd" class="foil tx">0</b><span>dias</span></div>
   <div class="lado e"><b id="qh" class="foil tx">0</b><span>horas</span></div><div class="lado"><b id="qm" class="foil tx">0</b><span>minutos</span></div>
   <div class="seg2">e <b id="qs">0</b> segundos para o baile</div></div></div>
- <div class="b" style="--x:259;--y:7600;--w:561"><button id="conf" aria-label="Confirme sua presença"><img src="img/confirme.webp" alt=""></button></div>
+ <div class="b" style="--x:259;--y:8290;--w:561"><button id="conf" aria-label="Confirme sua presença"><img src="img/confirme.webp" alt=""></button></div>
 </div></main>
 <canvas id="fag"></canvas>
 <button id="som" aria-label="Pausar ou tocar a música"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="x" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/><path class="y" d="M17 10l4 4M21 10l-4 4"/></svg></button>
@@ -170,8 +172,8 @@ function peca(cv,o){/* o: x,y,w,h na arte; a,b imagens */
 function pinta(o,t){if(o.x2){var f=o.fim||o.R>500;if(f&&!o.d2){o.d2=1;o.x2.clearRect(0,0,o.cv.width,o.cv.height);o.x2.drawImage(o.B,0,0,o.cv.width,o.cv.height)}return}
  var g=o.gl,U=o.U;g.viewport(0,0,o.cv.width,o.cv.height);g.uniform2f(U.c,o.c[0],o.c[1]);g.uniform1f(U.R,o.R);g.uniform1f(U.fim,o.fim);g.uniform1f(U.t,t);g.drawArrays(g.TRIANGLES,0,3)}
 var pa,pb,pc,pd,lb,ln;
-function cam(n,y,hh){var c=document.createElement('canvas');c.style.cssText='left:0;width:100%;top:'+y/81.66+'%;height:'+hh/81.66+'%';arte.insertBefore(c,$('#pen').nextSibling);return peca(c,{n:n,x:0,y:y,w:1080,h:hh,a:'img/flor-'+n+'.webp?2',b:'img/ouro-'+n+'.webp?2'})}
-pa=cam('a',0,923);pb=cam('b',1914,1109);pc=cam('c',3499,511);pd=cam('d',5946,1090);
+function cam(n,y,hh){var c=document.createElement('canvas');c.style.cssText='left:0;width:100%;top:'+y/88.56+'%;height:'+hh/88.56+'%';arte.insertBefore(c,$('#pen').nextSibling);return peca(c,{n:n,x:0,y:y,w:1080,h:hh,a:'img/flor-'+n+'.webp?2',b:'img/ouro-'+n+'.webp?2'})}
+pa=cam('a',0,923);pb=cam('b',1914,1109);pc=cam('c',3499,511);pd=cam('d',6636,1090);
 lb=peca($('#cb'),{n:'lb',logo:1,x:259.4,y:776,w:561.2,h:813,a:'img/brasao.svg'});ln=peca($('#cn'),{n:'ln',logo:1,x:91.7,y:1656.7,w:896.6,h:190,a:'img/nome.svg'});
 /* fagulhas */
 var fc=$('#fag'),fx=fc.getContext('2d'),F=[],dp=Math.min(2,devicePixelRatio||1);
